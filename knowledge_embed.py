@@ -10,14 +10,14 @@ embedder = SentenceTransformer('BAAI/bge-m3')
 import mysql.connector
 
 db = mysql.connector.connect(
-  host = "gateway01.ap-southeast-1.prod.aws.tidbcloud.com",
-  port = 4000,
-  user = "2j5p3FAFY9SMKvS.root",
-  password = "thbpnJzHhVwYy0bj",
-  database = "RAG",
-  ssl_ca = "E:\kulish\smt3\kb\CA\isrgrootx1.pem",
-  ssl_verify_cert = True,
-  ssl_verify_identity = True
+    host = "[HOST]",
+    port = 4000,
+    user = "[USERNAME]",
+    password = "[PASSWORD]",
+    database = "[DATABASE]",
+    ssl_ca = "[PATH_TO_CERTIFICATE]",
+    ssl_verify_cert = True,
+    ssl_verify_identity = True
 )
 
 curr =db.cursor()
